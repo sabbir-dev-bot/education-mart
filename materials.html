@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Education Mart - student portfolio and academic resources.">
+<title>Study Materials | Education Mart</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="materials">
+
+<header class="site-header">
+  <div class="wrap nav">
+    <a class="brand" href="profile.html"><span class="brand-mark brand-hover-mark">E<img src="images/profile.jpg" alt="Sabbir Hussain"></span><span>Education <b>Mart</b></span></a>
+    <button class="menu-btn" aria-label="Open navigation" aria-expanded="false">☰</button>
+    <nav class="nav-links" aria-label="Main navigation">
+      <a href="profile.html" data-nav="profile">My Profile</a>
+      <a href="about.html" data-nav="about">About</a>
+      <a href="contact.html" data-nav="contact">Contact Us</a>
+      <a href="semester.html" data-nav="semester">Semesters</a>
+      <a href="materials.html" data-nav="materials">Study Materials</a>
+      <a href="stationery.html" data-nav="stationery">Stationery</a>
+      <a href="order-history.html" data-nav="orders">Orders</a>
+      <a href="cart.html" data-nav="cart">Cart <span class="cart-count" data-cart-count>0</span></a>
+    </nav>
+    <button class="logout-btn" data-logout>Log out</button>
+  </div>
+</header>
+
+<main>
+<section class="page-hero"><div class="wrap"><p class="eyebrow">REFERENCE LIBRARY</p><h1>Study <span>Materials</span></h1><p>Browse university books and add them to your cart. Visit the dedicated stationery shop for illustrated product collections.</p></div></section>
+<section class="section materials-section"><div class="wrap">
+ <div class="shop-topline"><div><p class="eyebrow">SHOP THE COLLECTION</p><h2>Books & Stationery</h2></div><div class="shop-actions"><a class="btn" href="stationery.html">Stationery Shop →</a><a class="btn btn-outline" href="cart.html">View Cart →</a></div></div>
+ <div class="catalog-toolbar"><input id="search" type="search" placeholder="Search books, pens, notebooks..." aria-label="Search products"><div id="chips" class="chips"></div></div>
+ <p class="result-count" id="count" aria-live="polite"></p><div id="shopList"></div>
+ <p class="notice">Sample catalogue for the Web Technologies project. Cart and demo orders are saved in this browser using Local Storage; no online payment is collected.</p>
+</div></section>
+</main>
+
+<footer class="footer"><div class="wrap footer-inner">
+  <div><strong>Education Mart</strong><p>Your Academic Journey, One Book at a Time.</p></div>
+  <p>BS Computer Science · Web Technologies<br>Emerson University Multan</p>
+  <small>Academic demonstration website · Frontend prototype</small>
+</div></footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<script src="js/script.js"></script>
+</body></html>

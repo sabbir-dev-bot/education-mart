@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Education Mart - student portfolio and academic resources.">
+<title>Contact Us | Education Mart</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="contact">
+
+<header class="site-header">
+  <div class="wrap nav">
+    <a class="brand" href="profile.html"><span class="brand-mark brand-hover-mark">E<img src="images/profile.jpg" alt="Sabbir Hussain"></span><span>Education <b>Mart</b></span></a>
+    <button class="menu-btn" aria-label="Open navigation" aria-expanded="false">☰</button>
+    <nav class="nav-links" aria-label="Main navigation">
+      <a href="profile.html" data-nav="profile">My Profile</a>
+      <a href="about.html" data-nav="about">About</a>
+      <a href="contact.html" data-nav="contact">Contact Us</a>
+      <a href="semester.html" data-nav="semester">Semesters</a>
+      <a href="materials.html" data-nav="materials">Study Materials</a>
+      <a href="stationery.html" data-nav="stationery">Stationery</a>
+      <a href="order-history.html" data-nav="orders">Orders</a>
+      <a href="cart.html" data-nav="cart">Cart <span class="cart-count" data-cart-count>0</span></a>
+    </nav>
+    <button class="logout-btn" data-logout>Log out</button>
+  </div>
+</header>
+
+<main>
+<section class="page-hero"><div class="wrap"><p class="eyebrow">LET'S CONNECT</p><h1>Contact <span>Us</span></h1><p>Use this form to share a question, suggestion or feedback about the project.</p></div></section>
+<section class="section"><div class="wrap contact-layout">
+ <form id="contactForm" class="form-card" novalidate>
+  <div class="form-row"><div><label for="name">Your name</label><input id="name" name="name" autocomplete="name" required><small class="field-error" id="err-name"></small></div><div><label for="email">Email address</label><input id="email" name="email" type="email" autocomplete="email" required><small class="field-error" id="err-email"></small></div></div>
+  <div><label for="subject">Subject</label><input id="subject" name="subject" required><small class="field-error" id="err-subject"></small></div>
+  <div><label for="message">Message</label><textarea id="message" name="message" rows="5" required></textarea><small class="field-error" id="err-message"></small></div>
+  <button class="btn" type="submit">Send message <span>→</span></button><p class="success-message" id="confirm" role="status"></p>
+ </form>
+ <aside class="contact-aside"><p class="eyebrow">PROJECT INFORMATION</p><h2>Education Mart</h2><p>A student project for BS Computer Science, Web Technologies.</p><div class="contact-line"><span>University</span><b>Emerson University Multan</b></div><div class="contact-line"><span>Student</span><b>Sabbir Hussain</b></div><div class="contact-line"><span>Form status</span><b>Frontend demo only</b></div><p class="muted small-text">The form validates entries in the browser. A backend or email service is required to deliver messages.</p></aside>
+</div></section>
+</main>
+
+<footer class="footer"><div class="wrap footer-inner">
+  <div><strong>Education Mart</strong><p>Your Academic Journey, One Book at a Time.</p></div>
+  <p>BS Computer Science · Web Technologies<br>Emerson University Multan</p>
+  <small>Academic demonstration website · Frontend prototype</small>
+</div></footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<script src="js/script.js"></script>
+</body></html>
